@@ -254,19 +254,212 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IMQYDUWI
 
+[Document13]
+DocumentPath=Job.OutJob
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document14]
+DocumentPath=QKD-LD-002.BomDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [ProjectVariant1]
 UniqueId=65f5c987-a680-4766-ab03-fbf46d2a5e5c
 Description=Assembly
 AllowFabrication=0
 ParameterCount=0
-VariationCount=3
+VariationCount=2
 Variation1=Designator=R9|UniqueId=\FPZWGGGQ|Kind=1|AlternatePart=
-Variation2=Designator=C9|UniqueId=\DRONUNCP|Kind=1|AlternatePart=
-Variation3=Designator=D5|UniqueId=\XZVMUEBH|Kind=1|AlternatePart=
+Variation2=Designator=D5|UniqueId=\XZVMUEBH|Kind=1|AlternatePart=
 ParamVariationCount=0
 
 [GeneratedDocument1]
+DocumentPath=..\..\..\..\..\..\..\Program Files\Altium\AD26\https:\mcmasteru365-my.sharepoint.com\personal\szautna_mcmaster_ca\Documents\Desktop\QKD 2\PCB-Design-Files\PCB\Mfn Package\No Variations\BOM\BoM-QKD-LD-002.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument2]
 DocumentPath=Project Outputs for QKD-LD-002\Design Rule Check - QKD-LD-002.html
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\NC Drill\QKD-LD-002-NonPlated.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Mfn Package\QKD-LD-002\NC Drill\QKD-LD-002-NonPlated.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\NC Drill\QKD-LD-002-Plated.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Mfn Package\QKD-LD-002\NC Drill\QKD-LD-002-Plated.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\NC Drill\QKD-LD-002.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Mfn Package\QKD-LD-002\NC Drill\QKD-LD-002.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.G1
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.G1
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.G2
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.G2
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument18]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument19]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument20]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument21]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument22]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument23]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GKO
+DItemRevisionGUID=
+
+[GeneratedDocument24]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GKO
+DItemRevisionGUID=
+
+[GeneratedDocument25]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GM
+DItemRevisionGUID=
+
+[GeneratedDocument26]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GM
+DItemRevisionGUID=
+
+[GeneratedDocument27]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument28]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument29]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument30]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument31]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument32]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument33]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument34]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument35]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\NC Drill\QKD-LD-002.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument36]
+DocumentPath=Mfn Package\QKD-LD-002\NC Drill\QKD-LD-002.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument37]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.REP
+DItemRevisionGUID=
+
+[GeneratedDocument38]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.REP
+DItemRevisionGUID=
+
+[GeneratedDocument39]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\Gerber\QKD-LD-002.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument40]
+DocumentPath=Mfn Package\QKD-LD-002\Gerber\QKD-LD-002.RUL
+DItemRevisionGUID=
+
+[GeneratedDocument41]
+DocumentPath=Mfn Package\PRE-COM-001-FABPKG-01\NC Drill\QKD-LD-002.TXT
 DItemRevisionGUID=
 
 [Parameter1]
